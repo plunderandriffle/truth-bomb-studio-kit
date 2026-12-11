@@ -1,5 +1,7 @@
 # Song Studio — Replication Kit
 
+> **See the build first:** before building, view every image in `screenshots/` (captions in `screenshots/README.md`) — real captures of the original Space, no mockups. Match your rebuild's layout, copy hierarchy, and flows against them, and compare your finished home view (desktop + mobile) against them before calling it done.
+
 **Kit version 1.0.0 · Assembled 2026-12-05 from the live Space (audit read-backs same day)**
 
 This kit rebuilds the **Song Studio** Space (the Space itself is named
