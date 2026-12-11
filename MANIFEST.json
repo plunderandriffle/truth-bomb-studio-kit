@@ -5,8 +5,8 @@
   "note": "sha256 + byte size for every content file; re-verified against disk at generation. A handover that doesn't match its manifest doesn't ship.",
   "files": {
     "BUILD-PROMPT.md": {
-      "sha256": "87e6c060c22db4e938ba1e44aec1bf0bb7411b5fff313c3502330944f36493ea",
-      "bytes": 9623
+      "sha256": "39d57b0ce8fc210f5b7247d8a006ebe7ac824dd45f24a8723f6845544f0597dd",
+      "bytes": 9641
     },
     "EXECUTOR.md": {
       "sha256": "df408f5b428cacc1862cd0444224d4b2717a065254a831732874fbd2efe86606",
@@ -21,8 +21,8 @@
       "bytes": 3779
     },
     "README.md": {
-      "sha256": "20eee3cf92b13a155c0c547fbf34f2271c7697ad61e85f182c2ae0daf728ee22",
-      "bytes": 7929
+      "sha256": "772854aeafd029dc9887a626289a644d8f815c591873d90b47a547d7dd642f15",
+      "bytes": 8068
     },
     "SCHEMA.md": {
       "sha256": "87b1f41e98786199e986da00ff9affe6d431013a79fcbefbaa55724c955229cd",
@@ -37,8 +37,8 @@
       "bytes": 11680
     },
     "screenshots/README.md": {
-      "sha256": "25051dd23e220afb24067078ec8bbfddb651322a9e734246c5df6062e1813c48",
-      "bytes": 1373
+      "sha256": "4db33a7b6478d2215b609c9ed223af0b7223f2da3d82a1d82fe331dfaf6325b3",
+      "bytes": 1705
     },
     "screenshots/front-door-desktop.png": {
       "sha256": "f3c2529e1ac5db83a1c393598369f492cf5b843990137b6e6b8515d2d4f2df4b",
@@ -55,6 +55,14 @@
     "screenshots/front-door-mobile.png": {
       "sha256": "49254104994d70c3d783d0b0af27a8fd3cc0cc7c75734c435a6e4b4cf57381cc",
       "bytes": 59386
+    },
+    "screenshots/space-home-mobile.png": {
+      "sha256": "ae3f2b49834283949df11b3633939de8c8ddb28d2d54da1fa50188988c6ffb49",
+      "bytes": 118751
+    },
+    "screenshots/space-home.png": {
+      "sha256": "9fc3bfb8d3bd7fb7390fd71d9646e01f69aeb4ebbcaa886836f71be4b5557dba",
+      "bytes": 115076
     },
     "skills/design_engine/SKILL.md": {
       "sha256": "84704d10f165554f0a46ae5a460a0726a482b2588410ef6f8a6cb99ebb6f1070",

@@ -11,7 +11,7 @@ for its new owner, in their Muse, on their account. The kit's files
 are your spec: `SCHEMA.md` (data + actions), `catalog.json` (the
 narrowed catalog), `EXECUTOR.md` (the three executor lanes), `KEYS.md`
 (the keys checklist), `skills/` (bundled skills), `screenshots/` (what
-the front door looks like).
+the front door and the Space home look like).
 
 ---
 

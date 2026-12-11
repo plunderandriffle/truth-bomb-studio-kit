@@ -24,7 +24,7 @@ it into shape with Ralph, tap once, hear it.**
 | `catalog.json` | The Space's narrowed catalog, read back from the live Space: 6 content types and 12 styles, each style with its full generation profile (caption, BPM, key, vocalist, guidance). This is the Space's public seed data. |
 | `EXECUTOR.md` | The executor definitions — a kit without its executors is a dead Space whose buttons queue jobs nothing drains. Includes the backstop cron body, the on-demand dispatch pattern, and the render-engine contract. |
 | `skills/` | The skills the build needs, packaged as loadable folders (`SKILL.md` + `skill.yaml`). |
-| `screenshots/` | Real captures of the free front door, with captions. Space-view captures are pending — see the note in `screenshots/README.md`. |
+| `screenshots/` | Real captures of the free front door plus the Space home (desktop + mobile), with captions — view them FIRST. Workspace/result captures still owed; see `screenshots/README.md`. |
 
 ## How a song actually gets made (the honest engine story)
 
@@ -116,4 +116,6 @@ on an outside store creates no entitlement on the house record.
   checkout → entitlement → first song on a new account for this Space.
   The step that closes it is the fresh-account test in the pipeline's
   test protocol, run once the store product exists.
-- Space-view screenshots are pending (see `screenshots/README.md`).
+- Space home screenshots are in (desktop + mobile, 2026-12-10 audit
+  render); workspace/result-view captures are still owed
+  (see `screenshots/README.md`).
